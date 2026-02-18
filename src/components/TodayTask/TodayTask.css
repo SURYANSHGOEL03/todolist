@@ -1,0 +1,182 @@
+
+body {
+  background: #f3f4f6;
+  font-family: "Inter", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+
+.task {
+  background: #ffffff;
+  border-radius: 16px;
+  border: 2px solid #3b82f6; 
+  padding: 32px 40px;
+  max-width: 1100px;
+  margin: 40px auto;
+}
+
+.task-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: #6b7280;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.add-task {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #3b82f6;
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 28px;
+  cursor: pointer;
+}
+
+
+.task-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 16px;
+  border-radius: 12px;
+  margin-bottom: 8px;
+  transition: background 0.2s ease;
+}
+
+.task-row:hover {
+  background: #f9fafb;
+}
+
+.task-row.active {
+  background: #f0f4ff;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex: 1;
+}
+
+input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #4f46e5;
+  cursor: pointer;
+  flex-shrink: 0;
+  border-radius: 4px;
+}
+
+.task-text {
+  font-size: 15px;
+  color: #374151;
+}
+
+.task-row.completed .task-text {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
+
+.task-row.active .task-text {
+  color: #3b82f6;
+  font-weight: 500;
+}
+
+.badge {
+  font-size: 13px;
+  padding: 5px 16px;
+  border-radius: 999px;
+  font-weight: 500;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.badge.Overdue {
+  background: #fca5a5;
+  color: #ef4444;
+}
+
+.badge.DueToday {
+  background: #fcd34d; 
+  color: #92400e;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+.date {
+  color: #9ca3af;
+  min-width: 110px;
+  text-align: right;
+}
+
+.task-row.overdue .date {
+  color: #ef4444;
+  font-weight: 500;
+}
+
+.assignee {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 130px;
+  color: #374151;
+  font-size: 14px;
+}
+
+.assignee.is-me {
+  color: #3b82f6;
+  font-weight: 600;
+}
+
+.assignee-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.star {
+  font-size: 20px;
+  cursor: pointer;
+  color: #d1d5db; 
+  transition: color 0.15s ease;
+}
+
+.star.active {
+  color: #f59e0b; 
+}
+
+.star:hover {
+  color: #fbbf24;
+}
+
+/* .done-btn {
+  border: none;
+  padding: 6px 12px;
+  margin-right: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #22c55e;
+  color: white;
+  font-size: 12px;
+}
+
+.done-btn.undo {
+  background-color: #ef4444;
+}
+
+.completed-text {
+  text-decoration: line-through;
+  opacity: 0.6;
+} */
